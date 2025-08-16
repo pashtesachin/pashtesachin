@@ -4,7 +4,7 @@
 ---
 
 <p align="center">
-Senior Business Analyst | PMP | Expertise in Supply Chain, ERP Integration, and Process Automation | Digital Transformation | Delivering Business Solutions with Agile & Waterfall Methodologies | CPRE | Six Sigma
+Senior Business Analyst | PMP | Expertise in Supply Chain, ERP Integration, and Process Automation | Digital Transformation | Delivering Business Solutions with Agile & Waterfall Methodologies | CPRE | Six Sigma | Data Analyst | PowerBi Dashboard | Excel Dashboard
 </p>
 
 ---
